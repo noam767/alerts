@@ -1,0 +1,16 @@
+{
+  "name": "pikud-haoref-alert-bot",
+  "version": "1.0.0",
+  "description": "Pikud Ha'Oref alert email notification bot for South and Central Israel",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0",
+    "nodemailer": "^6.9.13",
+    "winston": "^3.13.0"
+  }
+}

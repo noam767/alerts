@@ -1,0 +1,17 @@
+services:
+  alert-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pikud-haoref-alerts
+    env_file:
+      - .env
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: '0.25'
+          memory: 128M
+        reservations:
+          cpus: '0.1'
+          memory: 64M
